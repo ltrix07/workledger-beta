@@ -1,0 +1,50 @@
+name: Request access
+description: Four short questions, about a minute.
+title: "Access request"
+labels: ["access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest! This page is public, so please don't write client names or contact details.
+        I'll send the invite to the GitHub account you are using now.
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which coding agent do you use?
+      options:
+        - Claude Code
+        - Codex
+        - Both
+        - Another one
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your system
+      options:
+        - Linux
+        - macOS
+        - Windows with WSL
+        - Windows without WSL
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: How do you charge clients?
+      options:
+        - By the hour
+        - Per project
+        - Both
+        - I don't have clients
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you count the time your agent works today?
+      description: One sentence is enough. "I don't" is fine too.
+    validations:
+      required: true
