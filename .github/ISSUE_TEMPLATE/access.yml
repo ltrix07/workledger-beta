@@ -15,7 +15,8 @@ body:
       options:
         - Claude Code
         - Codex
-        - Both
+        - OpenCode
+        - Several of these
         - Another one
     validations:
       required: true

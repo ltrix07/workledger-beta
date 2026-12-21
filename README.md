@@ -2,8 +2,8 @@
 
 **Your AI agent worked for 3 hours. You worked for 20 minutes. How many hours do you bill?**
 
-WorkLedger is a time tracker for freelancers who bill by the hour and work with Claude Code
-or Codex. It reads the session logs those tools already keep on your machine and turns them
+WorkLedger is a time tracker for freelancers who bill by the hour and work with Claude Code,
+Codex or OpenCode (experimental). It reads the session logs those tools already keep on your machine and turns them
 into hours per client, project and task.
 
 I built it for my own client work. Now I'm looking for 10–15 developers to find out whether
@@ -27,7 +27,7 @@ With Codex the counting is simpler for now: a turn counts from start to end, pau
 
 | | |
 |---|---|
-| Agent | Claude Code or Codex |
+| Agent | Claude Code or Codex. OpenCode support is new and experimental |
 | System | Linux is tested. macOS should work, but nobody has tried it yet. Windows is not supported natively. It might work through WSL, also untested |
 | Tools | Python 3.10+, git, a terminal |
 
