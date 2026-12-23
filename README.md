@@ -10,14 +10,16 @@ into hours per client, project and task.
 
 <sub>Real output on made-up data. The breakdown by source (Claude, Codex and so on) is left out to keep it short.</sub>
 
-I built it for my own client work. Now I'm looking for 10–15 developers to find out whether
+I built it for my own client work. Now I'm looking for developers to try it, to find out whether
 anyone else needs it.
 
 ### [Request access](https://github.com/ltrix07/workledger-beta/issues/new?template=access.yml)
 
-It takes about a minute and you need a GitHub account. The code is in a private repository, so I
-read every request and send invites by hand. The invite comes from GitHub, and I reply in your
-request. After that you can install it yourself or let your agent do it: the repository has
+**Everyone who asks gets access.** I'm not picking people. The repository is private for one reason:
+I want to stay in touch with everyone who uses the tool, so I can ask how it went and get feedback.
+
+The request takes about a minute and you need a GitHub account. I send invites by hand, so it may
+not be instant. The invite comes from GitHub, and I reply in your request. After that you can install it yourself or let your agent do it: the repository has
 instructions for both.
 
 ## How it counts time
