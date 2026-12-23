@@ -32,6 +32,7 @@ packages, nothing compiled. `./install.sh --dry-run` prints every change without
 - Two agents on the same task at the same time do not double the hours.
 - Background subagents of Claude Code count after the main agent has answered.
 - Any task can go on the invoice at $0, for example a fix for your own mistake.
+- Hours can be exported to CSV, with your rate and the amount per task.
 
 For example, the reminder task in the picture has two Claude Code turns. The first ran for 71 minutes with an
 18-minute gap in the middle, so it counts as 53. The second took 16. Total: 1:09.
