@@ -22,6 +22,9 @@ The request takes about a minute and you need a GitHub account. I send invites b
 not be instant. The invite comes from GitHub, and I reply in your request. After that you can install it yourself or let your agent do it: the repository has
 instructions for both.
 
+**You can read the code before you run it.** Testers get the full source: plain Python, no third-party
+packages, nothing compiled. `./install.sh --dry-run` prints every change without making any.
+
 ## How it counts time
 
 - Agent work counts, even when you are away from the keyboard.
