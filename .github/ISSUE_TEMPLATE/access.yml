@@ -1,5 +1,5 @@
 name: Request access
-description: Four short questions, about a minute.
+description: Five short questions, about a minute.
 title: "Access request"
 labels: ["access"]
 body:
@@ -49,3 +49,10 @@ body:
       description: One sentence is enough. "I don't" is fine too.
     validations:
       required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where did you find WorkLedger?
+      description: Optional. For example Discord, Telegram, X, GitHub search, a friend.
+    validations:
+      required: false

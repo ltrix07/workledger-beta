@@ -6,12 +6,19 @@ WorkLedger is a time tracker for freelancers who bill by the hour and work with 
 Codex or OpenCode (experimental). It reads the session logs those tools already keep on your machine and turns them
 into hours per client, project and task.
 
+![Terminal output of wt summary: hours per client, project and task](images/summary.png)
+
+<sub>Real output on made-up data. The breakdown by source (Claude, Codex and so on) is left out to keep it short.</sub>
+
 I built it for my own client work. Now I'm looking for 10–15 developers to find out whether
 anyone else needs it.
 
 ### [Request access](https://github.com/ltrix07/workledger-beta/issues/new?template=access.yml)
 
-It takes about a minute. The code is in a private repository, and I send invites by hand.
+It takes about a minute and you need a GitHub account. The code is in a private repository, so I
+read every request and send invites by hand. The invite comes from GitHub, and I reply in your
+request. After that you can install it yourself or let your agent do it: the repository has
+instructions for both.
 
 ## How it counts time
 
@@ -21,6 +28,9 @@ It takes about a minute. The code is in a private repository, and I send invites
 - Background subagents of Claude Code count after the main agent has answered.
 - Any task can go on the invoice at $0, for example a fix for your own mistake.
 
+For example, the reminder task in the picture has two Claude Code turns. The first ran for 71 minutes with an
+18-minute gap in the middle, so it counts as 53. The second took 16. Total: 1:09.
+
 With Codex the counting is simpler for now: a turn counts from start to end, pauses included.
 
 ## What you need
@@ -28,10 +38,10 @@ With Codex the counting is simpler for now: a turn counts from start to end, pau
 | | |
 |---|---|
 | Agent | Claude Code or Codex. OpenCode support is new and experimental |
-| System | Linux is tested. macOS should work, but nobody has tried it yet. Windows is not supported natively. It might work through WSL, also untested |
+| System | Linux is tested. macOS should work, but nobody has tried it yet. Native Windows is not supported yet, but it is being worked on. WSL might work, also untested |
 | Tools | Python 3.10+, git, a terminal |
 
-It is free and runs on your machine. There is no account and no telemetry. Hours leave your
+It is free and runs on your machine. WorkLedger itself has no account and no telemetry. Hours leave your
 machine only if you connect your own [Kimai](https://www.kimai.org/) for invoices. If you
 turn on the optional Claude Code hook, the current project and task names are added to your
 prompts.
